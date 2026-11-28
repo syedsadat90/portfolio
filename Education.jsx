@@ -1,0 +1,4 @@
+export default function Education(){return <section id="education" className="section section-light"><div className="container"><div className="section-heading"><p>MY JOURNEY</p><h2>Education</h2></div><div className="timeline">
+ <div className="timeline-item"><div className="timeline-dot"></div><div className="timeline-content"><span className="timeline-date">Present</span><h3>B.Sc. in Computer Science & Engineering</h3><h4>Metropolitan University, Sylhet</h4><p>Studying computer science with a focus on programming, software development, databases, operating systems, and computer technology.</p></div></div>
+ <div className="timeline-item"><div className="timeline-dot"></div><div className="timeline-content"><span className="timeline-date">Academic Background</span><h3>Higher Secondary Education</h3><h4>Bangladesh</h4><p>Completed higher secondary education and developed an interest in computers and technology.</p></div></div>
+ </div></div></section>}

@@ -1,0 +1,5 @@
+export default function About(){return <section id="about" className="section"><div className="container">
+ <div className="section-heading"><p>ABOUT ME</p><h2>Who I Am</h2></div><div className="about-grid">
+ <div className="about-text"><h3>I'm a CSE student who loves building things with technology.</h3><p>I am currently studying Computer Science and Engineering. My interests include web development, software development, databases, and problem solving.</p><p>I believe in learning by building real projects. I enjoy turning ideas into simple and useful applications while continuously improving my programming and design skills.</p><a href="#contact" className="primary-btn">Get In Touch</a></div>
+ <div className="about-info"><div className="info-box"><span>🎓</span><div><h4>Education</h4><p>B.Sc. in Computer Science & Engineering</p></div></div><div className="info-box"><span>💻</span><div><h4>Focus</h4><p>Web Development & Software Development</p></div></div><div className="info-box"><span>📍</span><div><h4>Location</h4><p>Sylhet, Bangladesh</p></div></div></div>
+ </div></div></section>}
